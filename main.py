@@ -7,14 +7,14 @@ print("========== FAKE NEWS BLOCKCHAIN SYSTEM ==========\n")
 # -----------------------------
 print("Step 1: Running Data Preprocessing...")
 subprocess.run(["python", "preprocessing/preprocess.py"])
-print("✅ Preprocessing Completed\n")
+print(" Preprocessing Completed\n")
 
 # -----------------------------
 # Step 2: Train Models (ALL DATASETS)
 # -----------------------------
 print("Step 2: Training ML Models (per dataset)...")
 subprocess.run(["python", "model/train_model.py"])
-print("✅ Model Training Completed\n")
+print(" Model Training Completed\n")
 
 # -----------------------------
 # Step 3: User Input
