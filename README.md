@@ -30,16 +30,6 @@ WELFake
 
 The Onion NotOnion
 
-# Machine Learning Models
-
-Logistic Regression
-
-Multinomial Naive Bayes
-
-Stochastic Gradient Descent
-
-Passive Aggressive Classifier
-
 # Running the Project
 
 Install dependencies using pip install -r requirements.txt.
