@@ -1,0 +1,3 @@
+experiment,model,valid_articles,duplicates_removed,accuracy,precision,recall,f1_score
+Fake_True_to_WELFake_Title_Body,LogisticRegression,63192,8763,0.1784244841119129,0.04967451952882827,0.0447110522093956,0.047062278592536845
+WELFake_Title_Body_to_Fake_True,LogisticRegression,38826,274,0.019574511924998712,0.0038786615723051987,0.003201758577845742,0.0035078534031413615
