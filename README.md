@@ -18,8 +18,6 @@ Smart contract access control and duplicate prevention.
 
 Evidence verification through blockchain.
 
-Interactive Streamlit dashboard.
-
 # Technologies Used
 
 Python, Pandas, NumPy, Scikit-learn, TF-IDF, LIME, SHAP, Solidity, Ganache, Web3.py and Streamlit.
