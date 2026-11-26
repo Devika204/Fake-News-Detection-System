@@ -1,80 +1,62 @@
-# Fake-News-Detection-System
+# TrustTrace – Fake News Detection Using Machine Learning, Explainable AI and Blockchain
 
-Overview
+# Overview
 
-TrustTrace is a fake news detection system that combines Machine Learning, Explainable Artificial Intelligence (XAI), and Blockchain technology.
+TrustTrace is a fake news detection system integrating Machine Learning, Explainable AI (XAI), and Blockchain technology. It classifies news articles as FAKE or REAL, explains model predictions, and stores article and prediction hashes on a blockchain for tamper-evident verification.
 
-The system uses multiple machine learning models to classify news articles as FAKE or REAL. Explainability techniques help interpret model predictions, while blockchain technology provides tamper-evident storage and verification of article hashes and their associated predictions.
+# Key Features
 
-The project also evaluates classification performance, source-related feature dependence, blockchain security, and transaction efficiency.
+Fake news classification using Machine Learning.
 
-Key Features
+Text preprocessing and TF-IDF feature extraction.
 
-Fake News Detection: Machine learning-based classification of news articles.
+LIME and SHAP for prediction explainability.
 
-Multiple Datasets: Model development and evaluation using Fake_True, WELFake, and The Onion datasets.
+Blockchain-based article and prediction hash storage.
 
-Explainable AI: LIME and SHAP for interpreting model predictions.
+Smart contract access control and duplicate prevention.
 
-Blockchain Evidence Storage: Stores article hashes and prediction hashes on a smart contract.
+Evidence verification through blockchain.
 
-Evidence Verification: Verifies whether an article's hash has previously been stored.
+Interactive Streamlit dashboard.
 
-Smart Contract Access Control: Owner-based authorization and recorder management.
+# Technologies Used
 
-Duplicate Prevention: Prevents repeated storage of the same article hash.
+Python, Pandas, NumPy, Scikit-learn, TF-IDF, LIME, SHAP, Solidity, Ganache, Web3.py and Streamlit.
 
-Performance Evaluation: Classification metrics, repeated cross-validation, ablation experiments, and blockchain benchmarking.
-
-Technologies Used
-
-Python
-
-Pandas and NumPy
-
-Scikit-learn
-
-TF-IDF
-
-Logistic Regression
-
-Machine Learning and Natural Language Processing
-
-LIME
-
-SHAP
-
-Solidity
-
-Ethereum-compatible Ganache blockchain
-
-Web3.py
-
-Streamlit
-
-Datasets
-
-The project uses three datasets:
-
-Dataset
-
-Description
+# Datasets
 
 Fake_True
 
-Fake and real news articles
-
 WELFake
 
-Fake and real news articles
+The Onion (evaluated separately using dataset-specific source-category labels).
 
-The Onion
+# Machine Learning Models
 
-Satirical and non-Onion source-category articles
+Logistic Regression
 
-The Onion dataset is treated separately because its labels represent dataset-specific source categories, not independently verified fake and real news.
+Multinomial Naive Bayes
 
-The models are evaluated using their respective dataset labels and evaluation protocols.
+Stochastic Gradient Descent
+
+Passive Aggressive Classifier
+
+# Running the Project
+
+Install dependencies using pip install -r requirements.txt.
+
+Start Ganache.
+
+Deploy the smart contract using python blockchain/deploy_contract.py.
+
+Update the deployed contract address in blockchain/store_hash.py.
+
+Launch the dashboard:
+
+```bash
+streamlit run model/dashboard.py
+```
 
 <img width="1840" height="817" alt="image" src="https://github.com/user-attachments/assets/fbe93266-dfbe-496f-932d-a250d254cff9" />
 <img width="1105" height="480" alt="image" src="https://github.com/user-attachments/assets/9c0933bc-e16d-4d20-a35c-ea7045e9313b" />
