@@ -28,7 +28,7 @@ Fake_True
 
 WELFake
 
-The Onion (evaluated separately using dataset-specific source-category labels).
+The Onion NotOnion
 
 # Machine Learning Models
 
